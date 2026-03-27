@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(48, 48, 48);
+  font-family: sans-serif;
+  color: white;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.parent {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center; /* Centers vertically */
+  height: 100vh;
+}
+
+.app {
+  background-color: white;
+  color: black;
+  padding: 30px;
+  width: 70%;
+  border-radius: 30px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 20px;
+  width: 80%;
+  font-size: 20px;
+}
+button {
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 20px;
+}
+
+#temp {
+  font-size: 50px;
+}
+
+#country {
+  margin-top: 9px;
+}
+
+@media screen and (max-width: 1023px) {
+  .app {
+    width: 100%;
+    padding: 10px;
+  }
+}
